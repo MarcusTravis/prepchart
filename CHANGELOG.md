@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04: monthly refresh
+- Link check of all outbound links; fixed dead Ready.gov /cars link (now /car) on the vehicle kit page. No price, spec, or product changes. Many sites returned 403 to automated checks and a few timed out; not treated as broken.
+
 ## 2026-11-20: search and structure
 - Unique titles and descriptions, JSON-LD (WebSite, breadcrumbs, Dataset on chart pages, FAQPage where a FAQ is visible), an updated sitemap with lastmod, robots.txt rules for major search and AI crawlers, and /llms.txt.
 - Short answer paragraphs and a visible FAQ on the home, bug-out bag, water-and-food, and backup power pages, using figures already cited from Ready.gov, CDC, CPSC and USDA. No new product prices invented.
